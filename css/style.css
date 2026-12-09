@@ -1285,6 +1285,8 @@ p { margin: 0 0 var(--space-2); color: var(--text-muted); }
     padding: 0 0 0 12px;
   }
   .nav-dropdown-item.open .dropdown { display: block; }
+  .nav-dropdown-item:hover .dropdown,
+  .nav-dropdown-item:focus-within .dropdown { transform: none; }
 }
 
 @media (max-width: 640px) {
