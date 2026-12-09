@@ -6,3 +6,20 @@
   [headers.values]
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
+
+# Retired services (TR19, gas safety, grease traps): tell search engines they are gone
+[[redirects]]
+  from = "/sectors/tr19*"
+  to = "/index.html"
+  status = 410
+  force = true
+[[redirects]]
+  from = "/sectors/gas-safety*"
+  to = "/index.html"
+  status = 410
+  force = true
+[[redirects]]
+  from = "/sectors/grease-trap*"
+  to = "/index.html"
+  status = 410
+  force = true

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /t.html
+Disallow: /thank-you.html
+
+Sitemap: https://sterlingoutbound.com/sitemap.xml
