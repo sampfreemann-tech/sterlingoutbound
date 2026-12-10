@@ -1298,3 +1298,13 @@ p { margin: 0 0 var(--space-2); color: var(--text-muted); }
   .receipt-list li { flex-direction: column; gap: 2px; }
   .receipt-list .receipt-val { text-align: left; }
 }
+
+/* ---- Guides ---- */
+.text-link, .guide a { color: var(--accent-on-dark); text-decoration: underline; text-underline-offset: 3px; }
+.guide ol { padding-left: 1.3em; list-style: decimal; margin-bottom: var(--space-2); }
+.guide li { margin-bottom: 6px; }
+.guide strong { color: var(--ink); }
+.guide-table { overflow-x: auto; margin: var(--space-2) 0; }
+.guide-table table { width: 100%; border-collapse: collapse; font-size: 15px; color: var(--text-muted); }
+.guide-table th, .guide-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line-strong); }
+.guide-table th { color: var(--ink); }
