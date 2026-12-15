@@ -28,9 +28,10 @@ document.documentElement.classList.remove("no-js");
   });
 
   // highlight current page in nav
-  const path = window.location.pathname.split("/").pop() || "index.html";
+  const page = (p) => p.split("/").pop().replace(/\.html$/, "") || "index";
+  const path = page(window.location.pathname);
   document.querySelectorAll(".nav-links a[href]").forEach((a) => {
-    const href = a.getAttribute("href").split("/").pop();
+    const href = page(a.getAttribute("href"));
     if (href === path) a.classList.add("active");
   });
 })();
