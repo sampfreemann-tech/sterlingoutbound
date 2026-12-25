@@ -1,4 +1,4 @@
-// Sterling Outbound: the phone menu, the call-booking window and the cost sum.
+// Sterling Outbound: the phone menu, the two examples, the call-booking window and the cost sum.
 // Every page works without this file.
 
 (function menu() {
@@ -14,6 +14,31 @@
   nav.addEventListener("click", (event) => {
     if (event.target.closest("a") && nav.classList.contains("open")) button.click();
   });
+})();
+
+// The cleaning and painting examples. Without this file both are shown, one under the other.
+(function examples() {
+  const tabs = [...document.querySelectorAll('.tabs [role="tab"]')];
+  const panelOf = (tab) => document.getElementById(tab.getAttribute("aria-controls"));
+  const pick = (chosen) => tabs.forEach((tab) => {
+    const on = tab === chosen;
+    tab.setAttribute("aria-selected", String(on));
+    tab.tabIndex = on ? 0 : -1;
+    panelOf(tab).hidden = !on;
+  });
+  tabs.forEach((tab, i) => {
+    panelOf(tab).setAttribute("role", "tabpanel");
+    panelOf(tab).setAttribute("aria-labelledby", tab.id);
+    tab.addEventListener("click", () => pick(tab));
+    tab.addEventListener("keydown", (event) => {
+      const move = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+      if (!move) return;
+      const next = tabs[(i + move + tabs.length) % tabs.length];
+      pick(next);
+      next.focus();
+    });
+  });
+  if (tabs.length) pick(tabs[0]);
 })();
 
 // Calendly is only loaded when someone presses the button. If it can't load,
