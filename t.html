@@ -25,8 +25,8 @@
   <p class="note">Nothing is sent until you press send in Messages.</p>
 </main>
 <script>
-  // Sterling (D-440): the Telegram button lands here with the number and the text after the "#".
-  // The part after "#" never leaves this phone (browsers don't send it to the web server).
+  // Opens a ready-written text in the phone's own Messages app.
+  // The number and the text come after the "#", which browsers never send to the web server.
   (function () {
     var q = {};
     location.hash.replace(/^#/, "").split("&").forEach(function (kv) {

@@ -24,6 +24,12 @@
   status = 410
   force = true
 
+# The photo's old address
+[[redirects]]
+  from = "/img/sam-freeman.jpg"
+  to = "/img/samuel-freeman.jpg"
+  status = 301
+
 # The old "What you get" page. Its sample brief and checks now live on How it works.
 [[redirects]]
   from = "/what-you-get*"
