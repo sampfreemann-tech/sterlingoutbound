@@ -23,8 +23,10 @@
   to = "/index.html"
   status = 410
   force = true
+
+# The old "What you get" page. Its sample brief and checks now live on How it works.
 [[redirects]]
   from = "/what-you-get*"
-  to = "/index.html"
-  status = 410
+  to = "/how-it-works"
+  status = 301
   force = true

@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Appointment Setting for Cleaning &amp; Painting Firms | Sterling Outbound</title>
 <meta name="description" content="We book site visits with local business owners and managers for UK commercial cleaning and painting contractors. First one free, then £150 per appointment held.">
+<link rel="canonical" href="https://sterlingoutbound.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sterling Outbound">
 <meta property="og:title" content="Appointment Setting for Cleaning &amp; Painting Firms | Sterling Outbound">
@@ -14,15 +15,16 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://sterlingoutbound.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<meta name="theme-color" content="#0a2138">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="/css/style.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -63,519 +65,264 @@
 }
 </script>
 </head>
-<body class="no-js">
+<body>
+<a class="skip" href="#main">Skip to the content</a>
 
 <header class="site-header">
-  <div class="container header-inner">
-    <a href="/" class="logo"><span class="dot"></span>Sterling Outbound</a>
-    <nav class="main-nav">
-      <ul class="nav-links" id="navLinks">
-        <li><a href="/" class="active">Home</a></li>
-        <li><a href="/how-it-works">How It Works</a></li>
-        <li class="nav-dropdown-item">
-          <a href="#" class="has-dropdown">Who We Help <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
-          <div class="dropdown">
-            <a href="/sectors/cleaning">Commercial Cleaning</a>
-            <a href="/sectors/painting">Commercial Painting &amp; Decorating</a>
-            <a href="/sectors/industrial-exterior">Industrial Exterior &amp; Coatings</a>
-          </div>
-        </li>
-        <li><a href="/about">About</a></li>
-        <li><a href="/faq">FAQ</a></li>
-        <li><a href="/contact" class="btn btn-primary btn-sm">Get Your Local Buyer Check</a></li>
-      </ul>
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
-        <span></span><span></span><span></span>
-      </button>
+  <div class="wrap header-row">
+    <a class="brand" href="/"><img src="/img/logo-mark.png" width="38" height="38" alt="">Sterling Outbound</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="/sectors/cleaning">Cleaning</a>
+      <a href="/sectors/painting">Painting</a>
+      <a href="/sectors/industrial-exterior">Industrial</a>
+      <a href="/how-it-works">How it works</a>
+      <a href="/#prices">Prices</a>
+      <a href="/about">About</a>
+      <a href="/faq">FAQ</a>
+      <a class="btn btn-small" href="/contact">Free buyer check</a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main">
 
-  <!-- 1. HERO -->
   <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <span class="eyebrow">For commercial cleaning &amp; painting contractors</span>
-        <h1>Qualified meetings with commercial buyers.</h1>
-        <p class="lede">We contact businesses in your service area, check who wants the work you do, and arrange a site visit with the person who can commission it: an office reviewing its cleaning contract, a warehouse that needs regular cover, a dealership planning a repaint.</p>
-        <div class="hero-actions">
-          <a href="/contact" class="btn btn-primary">Get Your Local Buyer Check</a>
-          <a href="/how-it-works" class="btn btn-ghost">See How It Works</a>
-        </div>
-        <div class="price-box" style="margin-top:var(--space-4);padding:14px 18px;border:1px solid rgba(255,255,255,.18);border-radius:12px;max-width:560px;font-size:15px;line-height:1.55;">
-          <strong>&pound;150 per appointment that takes place.</strong> Your first one is free. No retainer, no monthly fee. If a buyer doesn't turn up, we rebook at no charge.<br>
-          <span style="opacity:.8;font-size:13.5px;">Optional: &pound;75 one-off to send from a mailbox in your own company's name.</span>
-        </div>
-        <p class="specialist-line" style="margin-top:var(--space-4);">Commercial Cleaning &nbsp;&middot;&nbsp; Painting &amp; Decorating</p>
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Meet local businesses that need a commercial cleaner or decorator.</h1>
+        <p class="lede">We find them, write to the person who decides and arrange the visit. You turn up and price the job.</p>
+        <ul class="ticks">
+          <li>Your first appointment is free</li>
+          <li>After that, &pound;150 for each one that takes place</li>
+          <li>No retainer, no monthly fee and no minimum term</li>
+        </ul>
+        <p class="where">We write to <strong>offices, warehouses, car showrooms, factories and gyms</strong> across the UK, mostly ones where the owner still makes the decisions.</p>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="hero-network">
-          <div class="hero-network-row">
-            <span class="hn-node" data-hn-node><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/></svg></span>
-            <span class="hn-node" data-hn-node><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/></svg></span>
-            <span class="hn-node" data-hn-node><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/></svg></span>
-            <span class="hn-node" data-hn-node><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/></svg></span>
-            <span class="hn-node" data-hn-node><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/></svg></span>
-            <span class="hn-node" data-hn-node><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/></svg></span>
+      <div>
+        <form class="form-card" name="prospect-sample" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+          <input type="hidden" name="form-name" value="prospect-sample">
+          <p class="trap" aria-hidden="true"><label>Leave this field blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <input type="hidden" name="ideal_customer" value="">
+          <input type="hidden" name="capacity" value="">
+          <h2>See who we'd contact near you</h2>
+          <p>We'll email you a free list of local businesses we'd write to first, and who decides at each one. It's yours to keep.</p>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" required autocomplete="name">
           </div>
-          <span class="hero-network-label">Your service area — filtered to businesses that fit</span>
-          <div class="hero-network-connector" aria-hidden="true"></div>
-        </div>
-        <div class="flow-card">
-          <span class="flow-card-eyebrow">Illustrative campaign flow</span>
-
-          <div class="flow-stage is-done" data-reveal-item>
-            <div class="flow-stage-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
-            </div>
-            <div class="flow-stage-body">
-              <div class="flow-stage-top">
-                <span class="flow-stage-title">Prospect identified</span>
-                <span class="pill pill-done">Done</span>
-              </div>
-              <p class="flow-stage-sub">Business matched to your target criteria.</p>
-              <span class="flow-progress"><span class="flow-progress-bar"></span></span>
-            </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
           </div>
-
-          <div class="flow-stage is-done" data-reveal-item>
-            <div class="flow-stage-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
-            </div>
-            <div class="flow-stage-body">
-              <div class="flow-stage-top">
-                <span class="flow-stage-title">Decision-maker contacted</span>
-                <span class="pill pill-done">Done</span>
-              </div>
-              <p class="flow-stage-sub">Research-led outreach opens the conversation.</p>
-              <span class="flow-progress"><span class="flow-progress-bar"></span></span>
-            </div>
+          <div class="field">
+            <label for="service">What do you do?</label>
+            <select id="service" name="service" required>
+              <option value="">Choose one</option>
+              <option value="Commercial Cleaning">Commercial cleaning</option>
+              <option value="Commercial Painting &amp; Decorating">Commercial painting and decorating</option>
+              <option value="Other commercial trade">Other commercial trade</option>
+            </select>
           </div>
-
-          <div class="flow-stage is-active" data-reveal-item>
-            <div class="flow-stage-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            </div>
-            <div class="flow-stage-body">
-              <div class="flow-stage-top">
-                <span class="flow-stage-title">Qualifying interest</span>
-                <span class="pill pill-active">In progress</span>
-              </div>
-              <p class="flow-stage-sub">Checked against service, location and timeframe.</p>
-              <span class="flow-progress"><span class="flow-progress-bar"></span></span>
-            </div>
+          <div class="field">
+            <label for="area">Town or area you cover</label>
+            <input type="text" id="area" name="service_area" required>
           </div>
-
-          <div class="flow-stage" data-reveal-item>
-            <div class="flow-stage-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
-            </div>
-            <div class="flow-stage-body">
-              <div class="flow-stage-top">
-                <span class="flow-stage-title">Appointment booked</span>
-                <span class="pill pill-queued">Queued</span>
-              </div>
-              <p class="flow-stage-sub">Agreed with you and the buyer.</p>
-              <span class="flow-progress"><span class="flow-progress-bar"></span></span>
-            </div>
-          </div>
-        </div>
+          <button class="btn btn-full" type="submit">Email me the list</button>
+          <p class="from-sam"><img src="/img/sam-freeman.jpg" width="44" height="44" alt=""> <span>It comes from Sam Freeman, who runs Sterling Outbound. It isn't a sales call.</span></p>
+        </form>
       </div>
     </div>
   </section>
 
-  <!-- FOUNDER -->
-  <section class="section section-tight" data-reveal>
-    <div class="container" style="display:flex;gap:28px;align-items:center;flex-wrap:wrap;max-width:860px;">
-      <img src="img/sam-freeman.jpg" alt="Samuel Freeman, founder of Sterling Outbound" style="width:120px;height:120px;border-radius:50%;object-fit:cover;flex:none;">
-      <div style="flex:1;min-width:260px;">
-        <span class="eyebrow">Who you deal with</span>
-        <h2 style="margin:6px 0 10px;">Samuel Freeman, founder</h2>
-        <p>Sterling Outbound is a small UK agency, and I run it. We agree the area you cover, the sites you want and what makes a meeting worth your time. Then we research local businesses, write to the people who look after their premises and check their interest before arranging anything. Every reply, booking and appointment comes through me.</p>
-        <p style="margin-top:8px;"><a href="mailto:samuelfreeman@sterlingoutbound.com">samuelfreeman@sterlingoutbound.com</a> &nbsp;&middot;&nbsp; <a href="/about">More about me</a></p>
+  <section class="section">
+    <div class="wrap person">
+      <div class="person-photo"><img src="/img/sam-freeman.jpg" width="480" height="480" alt="Sam Freeman, founder of Sterling Outbound"></div>
+      <div>
+        <h2>Hello, I'm Sam. I run Sterling Outbound.</h2>
+        <p>We're a small UK agency that only works with commercial cleaning, painting and coatings firms, and I'm the person you'll deal with.</p>
+        <p>We agree the area you cover, the sites you want and the smallest job worth your time. Then we do the searching, the writing and the chasing, and you meet the people who are interested.</p>
+        <p>We're working with five firms at the moment, from Swansea to London.</p>
+        <p class="links"><a href="mailto:samuelfreeman@sterlingoutbound.com">Email me</a> <a href="/about">More about me</a> <a href="https://www.linkedin.com/in/samuel-freeman-57308042b/" target="_blank" rel="noopener">LinkedIn</a></p>
       </div>
     </div>
   </section>
 
-  <!-- 2. SPECIALIST FOCUS -->
-  <section class="section" data-reveal>
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Who it's for</span>
-        <h2>Built for specialist commercial contractors</h2>
-        <p class="lede">Sterling Outbound works with a few specialist trades only, so every message speaks with real fluency about the work you do and the buildings you do it in.</p>
-      </div>
-      <div class="feature-grid feature-grid-4">
-        <div class="feature-tile" data-reveal-item>
-          <div class="feature-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 21V5h10v16"/><path d="M14 9h6v12"/><path d="M7 9h4M7 13h4M7 17h4"/><path d="M2 21h20"/></svg></div>
-          <h3>Commercial Cleaning</h3>
-          <p>Recurring contract cleaning for owner-run offices, warehouses, dealerships, gyms and factories.</p>
-          <a href="/sectors/cleaning" class="item-link">See how <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-        <div class="feature-tile" data-reveal-item>
-          <div class="feature-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="3" width="14" height="6" rx="1"/><path d="M17 6h3v5h-8v3"/><rect x="10.5" y="14" width="3" height="7" rx="1"/></svg></div>
-          <h3>Commercial Painting &amp; Decorating</h3>
-          <p>Planned repainting, refits and redecoration for offices, showrooms, industrial units and other business premises, plus re-coating of metal cladding and roofs.</p>
-          <a href="/sectors/painting" class="item-link">See how <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-        <div class="feature-tile" data-reveal-item>
-          <div class="feature-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 21h20"/><path d="M4 21V10l8-6 8 6v11"/><path d="M8 21v-6h8v6"/></svg></div>
-          <h3>Industrial Exterior &amp; Coatings</h3>
-          <p>Cladding, yard and loading bay cleaning, and roof and cladding coatings for owner-run warehouses, factories, estates and farm buildings.</p>
-          <a href="/sectors/industrial-exterior" class="item-link">See how <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-      </div>
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>You tell us what you want</h3>
+          <p>The towns you cover, the kind of sites you like, and the smallest job worth your time.</p>
+        </li>
+        <li>
+          <h3>We write to the right people</h3>
+          <p>We find businesses that fit, work out who looks after the building, and email them about your firm.</p>
+        </li>
+        <li>
+          <h3>You meet them and quote</h3>
+          <p>When someone's interested, you get their name, number and what they said the same day. Ring them yourself, or we'll agree the time for you.</p>
+        </li>
+      </ol>
+      <p class="more"><a href="/how-it-works">See the whole process, step by step</a></p>
+    </div>
+  </section>
 
-      <div style="margin-top:var(--space-7);">
-        <svg class="network-diagram" viewBox="0 0 560 300" role="img" aria-label="Diagram showing how Sterling Outbound maps a service area to relevant commercial business types and their decision-makers">
-          <path class="net-line" d="M80,150 L245,60"/>
-          <path class="net-line" d="M80,150 L330,95"/>
-          <path class="net-line" d="M80,150 L370,150"/>
-          <path class="net-line" d="M80,150 L330,205"/>
-          <path class="net-line" d="M80,150 L245,240"/>
-          <circle class="net-hub" cx="80" cy="150" r="15"/>
-          <text x="80" y="185" text-anchor="middle">Your service area</text>
-          <circle class="net-node is-accent" cx="245" cy="60" r="6"/>
-          <text x="260" y="58">Owner-run office</text>
-          <circle class="net-node" cx="330" cy="95" r="6"/>
-          <text x="345" y="93">Warehouse</text>
-          <circle class="net-node is-accent" cx="370" cy="150" r="6"/>
-          <text x="385" y="148">Car dealership</text>
-          <circle class="net-node" cx="330" cy="205" r="6"/>
-          <text x="345" y="203">Gym</text>
-          <circle class="net-node is-accent" cx="245" cy="240" r="6"/>
-          <text x="260" y="238">Manufacturer</text>
-        </svg>
-        <p class="meta-line" style="margin-top:var(--space-2);">A representation of how targeting works — each business type is filtered down to the actual decision-maker, not a generic inbox.</p>
-
-        <div class="targeting-filter">
-          <div class="targeting-filter-arrow" aria-hidden="true"></div>
-          <span class="targeting-filter-label" data-reveal-item>Filtered against</span>
-          <div class="targeting-filter-row">
-            <span class="filter-chip" data-reveal-item>Service</span>
-            <span class="filter-chip" data-reveal-item>Location</span>
-            <span class="filter-chip" data-reveal-item>Business type</span>
-            <span class="filter-chip" data-reveal-item>Decision-maker</span>
-            <span class="filter-chip" data-reveal-item>Commercial fit</span>
-          </div>
-          <div class="targeting-filter-arrow" aria-hidden="true"></div>
-          <div class="targeting-outcome" data-reveal-item>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
-            <span>Relevant buyers reach you</span>
-          </div>
-        </div>
+  <section class="section soft">
+    <div class="wrap split">
+      <div>
+        <h2>What we check before we book</h2>
+        <p class="intro">You only pay for an appointment when all four of these are true.</p>
+        <ul class="ticks">
+          <li>It's the right kind of site, in your area.</li>
+          <li>You're meeting the person who decides, or who signs it off.</li>
+          <li>They have a real need in the next six months.</li>
+          <li>The work is a sensible size for you.</li>
+        </ul>
+        <p class="after">If an appointment misses any of these, tell us within five working days and you won't be charged.</p>
+      </div>
+      <div class="brief">
+        <div class="brief-head"><h3>Appointment brief</h3><span>Sample</span></div>
+        <dl>
+          <div><dt>Site</dt><dd>Family-owned parts supplier in Daventry, offices and one warehouse</dd></div>
+          <div><dt>Meeting</dt><dd>Operations manager, who signs off the cleaning. Direct number included.</dd></div>
+          <div><dt>Wants</dt><dd>Offices, canteen and washrooms cleaned five evenings a week</dd></div>
+          <div><dt>Why now</dt><dd>The current cleaner keeps missing evenings</dd></div>
+          <div><dt>Timing</dt><dd>Someone new in place by March</dd></div>
+          <div><dt>Agreed</dt><dd>Walk-round on Tuesday at 10am</dd></div>
+        </dl>
+        <p>This is a made-up example to show what you'd receive. It isn't a real customer.</p>
       </div>
     </div>
   </section>
 
-  <!-- 3. PROCESS -->
-  <section class="section section-tight" data-reveal>
-    <div class="container">
-      <div class="section-head center">
-        <span class="eyebrow">The process</span>
-        <h2>We find the opportunity. You take the job.</h2>
-      </div>
-      <div class="process-panel">
-        <div class="process-track">
-          <div class="process-track-row">
-            <div class="process-node">
-              <div class="process-dot">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg>
-                <span class="step-number">01</span>
-              </div>
-              <div><h3>Find</h3><p>Businesses that fit your agreed target criteria come into view.</p></div>
-            </div>
-            <div class="process-node">
-              <div class="process-dot">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
-                <span class="step-number">02</span>
-              </div>
-              <div><h3>Contact</h3><p>A research-led, personalised line of contact opens with each one.</p></div>
-            </div>
-            <div class="process-node">
-              <div class="process-dot">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12.5l2 2 4-4.5"/><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg>
-                <span class="step-number">03</span>
-              </div>
-              <div><h3>Qualify</h3><p>Genuine interest is identified and checked against your criteria.</p></div>
-            </div>
-            <div class="process-node is-final">
-              <div class="process-dot">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8.5 15l2 2 4.5-4.5"/></svg>
-                <span class="step-number">04</span>
-              </div>
-              <div><h3>Book</h3><p>The qualified buyer becomes a site visit, agreed with you.</p></div>
-            </div>
-          </div>
+  <section class="section" id="prices">
+    <div class="wrap">
+      <h2>What it costs</h2>
+      <div class="prices">
+        <div class="price">
+          <h3>Your first appointment</h3>
+          <p class="figure">Free</p>
+          <p>See the quality of what we book before you pay for any.</p>
         </div>
-        <p style="margin-top:var(--space-5);color:var(--text-muted);">No prospect lists to chase. No cold calling. No follow-up spreadsheets. <span style="color:var(--ink);">You just show up.</span></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. CAMPAIGN SHOWCASE -->
-  <section class="section campaign-showcase" data-reveal>
-    <div class="container">
-      <div class="section-head center">
-        <span class="eyebrow">See how a campaign works</span>
-        <h2>A fictional example of how a campaign runs</h2>
-        <p class="lede">Two trades. One system. Here's what a campaign looks like end to end.</p>
-      </div>
-      <div class="campaign-tabs" role="tablist">
-        <button class="campaign-tab is-active" type="button" data-campaign-tab="cleaning" role="tab" aria-selected="true">Commercial Cleaning</button>
-        <button class="campaign-tab" type="button" data-campaign-tab="painting" role="tab" aria-selected="false">Painting &amp; Decorating</button>
-      </div>
-    </div>
-
-    <div class="campaign-stage">
-      <div class="container">
-        <!-- Cleaning campaign -->
-        <div class="campaign-panel is-active" data-campaign-panel="cleaning">
-          <div class="campaign-panel-inner">
-            <div class="demo-banner">
-              <span class="demo-banner-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg></span>
-              <div class="demo-banner-copy">
-                <span class="demo-banner-title">Demonstration Campaign</span>
-                <p>Fictional example showing how a Sterling Outbound campaign could work. Not a client result.</p>
-              </div>
-            </div>
-            <div class="campaign-journey">
-              <div class="campaign-spine" aria-hidden="true"></div>
-              <div class="campaign-pulse" aria-hidden="true"></div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></svg></div>
-                <span class="campaign-label">01 — Target</span>
-                <div class="campaign-headline">Owner-run logistics firm <span>&middot; 2 warehouses</span></div>
-              </div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg></div>
-                <span class="campaign-label">02 — Discovery</span>
-                <p class="campaign-detail">Two sites fifteen minutes apart, recently expanded. Cleaning is fitted in by warehouse staff around their shifts.</p>
-              </div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.5-4 4-6 7-6s5.5 2 7 6"/></svg></div>
-                <span class="campaign-label">03 — Decision Maker</span>
-                <div class="campaign-headline">Managing Director</div>
-              </div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 3L3 10.5l7 2.5 2.5 7L21 3z"/><path d="M12.5 13.5L21 3"/></svg></div>
-                <span class="campaign-label">04 — Outreach</span>
-                <p class="campaign-quote">Hi [Name] — saw [Company] has taken on a second warehouse on [Estate]. Once there are two sites, cleaning often ends up with whoever has a spare hour. A local contract crew covering both usually costs less than people think. Worth a quick walk-round to price it?</p>
-              </div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v10H8l-4 4V5z"/></svg></div>
-                <span class="campaign-label">05 — Response</span>
-                <p class="campaign-quote">Timely, actually. The new site's welfare areas are a mess and the lads hate doing it. Can someone come over next week?</p>
-              </div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12.5l2 2 4-4.5"/><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg></div>
-                <span class="campaign-label">06 — Qualification</span>
-                <div class="campaign-tags">
-                  <span class="campaign-tag">Owner-run business</span>
-                  <span class="campaign-tag">Regular cleaning need</span>
-                  <span class="campaign-tag">In service area</span>
-                  <span class="campaign-tag">Decision-maker confirmed</span>
-                  <span class="campaign-tag">Timeframe: this month</span>
-                </div>
-              </div>
-              <div class="campaign-node-row is-final">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8.5 15l2 2 4.5-4.5"/></svg></div>
-                <span class="campaign-label">07 — Appointment</span>
-                <div class="campaign-headline is-success">Booked — Tuesday 10:00, walk-round of both sites</div>
-                <p class="campaign-detail">Straight into the cleaning contractor's diary, with the Managing Director.</p>
-              </div>
-            </div>
-          </div>
+        <div class="price main">
+          <h3>Every appointment after that</h3>
+          <p class="figure">&pound;150</p>
+          <p>Only if it takes place. We invoice once a month.</p>
         </div>
-
-        <!-- Painting campaign -->
-        <div class="campaign-panel" data-campaign-panel="painting" hidden>
-          <div class="campaign-panel-inner">
-            <div class="demo-banner">
-              <span class="demo-banner-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg></span>
-              <div class="demo-banner-copy">
-                <span class="demo-banner-title">Demonstration Campaign</span>
-                <p>Fictional example showing how a Sterling Outbound campaign could work. Not a client result.</p>
-              </div>
-            </div>
-            <div class="campaign-journey">
-              <div class="campaign-spine" aria-hidden="true"></div>
-              <div class="campaign-pulse" aria-hidden="true"></div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></svg></div>
-                <span class="campaign-label">01 — Target</span>
-                <div class="campaign-headline">Independent car dealership <span>&middot; showroom + workshop</span></div>
-              </div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg></div>
-                <span class="campaign-label">02 — Discovery</span>
-                <p class="campaign-detail">Road-facing frontage visibly faded; dealerships tend to refresh before the March plate change.</p>
-              </div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.5-4 4-6 7-6s5.5 2 7 6"/></svg></div>
-                <span class="campaign-label">03 — Decision Maker</span>
-                <div class="campaign-headline">Dealer Principal</div>
-              </div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 3L3 10.5l7 2.5 2.5 7L21 3z"/><path d="M12.5 13.5L21 3"/></svg></div>
-                <span class="campaign-label">04 — Outreach</span>
-                <p class="campaign-quote">Hi [Name] — the showroom front on [Road] is the first thing buyers see. Most dealerships get repainting done in the quiet weeks after Christmas so it's fresh for March. Worth a quick visit to measure up and price it?</p>
-              </div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v10H8l-4 4V5z"/></svg></div>
-                <span class="campaign-label">05 — Response</span>
-                <p class="campaign-quote">It's been on the list for a year. If it can be done without closing the showroom, come and have a look.</p>
-              </div>
-              <div class="campaign-node-row">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12.5l2 2 4-4.5"/><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg></div>
-                <span class="campaign-label">06 — Qualification</span>
-                <div class="campaign-tags">
-                  <span class="campaign-tag">Owner-run business</span>
-                  <span class="campaign-tag">In service area</span>
-                  <span class="campaign-tag">Work wanted before March</span>
-                  <span class="campaign-tag">Decision-maker confirmed</span>
-                </div>
-              </div>
-              <div class="campaign-node-row is-final">
-                <div class="campaign-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8.5 15l2 2 4.5-4.5"/></svg></div>
-                <span class="campaign-label">07 — Appointment</span>
-                <div class="campaign-headline is-success">Booked — site visit to measure up and quote</div>
-                <p class="campaign-detail">Straight into the decorator's diary.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. WHY STERLING -->
-  <section class="section section-tight" data-reveal>
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Why Sterling</span>
-        <h2>A sales channel. Not another lead list.</h2>
-      </div>
-      <div class="compare-grid">
-        <div class="compare-col compare-col-off" data-reveal-item>
-          <div class="compare-head"><span class="compare-title">Generic outbound agencies</span></div>
-          <ul class="compare-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>Broad, generic prospect lists</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>Templated mass outreach</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>Any reply counted as a "lead"</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>Reporting on activity, not outcomes</li>
-          </ul>
-        </div>
-        <div class="compare-col compare-col-on" data-reveal-item>
-          <div class="compare-head"><span class="compare-title">Sterling Outbound</span></div>
-          <ul class="compare-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Specialist targeting</strong> for the commercial buyers relevant to your exact service</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Done for you</strong> — prospecting, outreach and initial qualification end to end</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Qualified opportunities only</strong> — genuine interest before it reaches you</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Commercial focus</strong> — real appointments, not vanity metrics</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg><span><strong>First appointment on us</strong> — judge the quality before you pay for any appointments</span></li>
-          </ul>
+        <div class="price">
+          <h3>Your own mailbox</h3>
+          <p class="figure">&pound;75 <small>once</small></p>
+          <p>Optional. We write to buyers from an address in your company's name.</p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- 6. QUALIFICATION + CALENDAR PROTECTION -->
-  <section class="section" data-reveal>
-    <div class="container" style="max-width:760px;">
-      <div class="section-head">
-        <span class="eyebrow">How we qualify</span>
-        <h2>We don't just book meetings. We protect your calendar.</h2>
-      </div>
-
-      <div class="funnel-flow">
-        <span class="stage">Prospect</span><span class="arrow">&rarr;</span>
-        <span class="stage">Engaged</span><span class="arrow">&rarr;</span>
-        <span class="stage">Qualified</span><span class="arrow">&rarr;</span>
-        <span class="stage is-final">Appointment</span>
-      </div>
-
-      <p style="margin-top:var(--space-4);">Before a conversation becomes an appointment, we weigh it against the criteria that actually matter to you: correct business type, relevant service, location, decision-maker, genuine interest, timeframe, commercial fit, and your current capacity.</p>
-
-      <div class="transparency-note">
-        We don't promise that every prospect will buy. We focus on controlling what we can: targeting, research, messaging, follow-up, qualification and reporting.
-      </div>
-    </div>
-  </section>
-
-  <!-- 7. WHAT YOU RECEIVE -->
-  <section class="section section-tight" data-reveal>
-    <div class="container" style="max-width:760px;">
-      <div class="section-head">
-        <span class="eyebrow">The deliverable</span>
-        <h2>When an opportunity is ready</h2>
-        <p class="lede">Every qualified opportunity arrives with everything you need to walk into the appointment prepared.</p>
-      </div>
-      <ul class="receipt-list">
-        <li><span class="receipt-key">Company</span><span class="receipt-val">Business name &amp; site(s)</span></li>
-        <li><span class="receipt-key">Contact</span><span class="receipt-val">Decision-maker name &amp; role</span></li>
-        <li><span class="receipt-key">Location</span><span class="receipt-val">Premises address</span></li>
-        <li><span class="receipt-key">Service need</span><span class="receipt-val">What they're looking for</span></li>
-        <li><span class="receipt-key">Context</span><span class="receipt-val">Relevant detail from the conversation</span></li>
-        <li><span class="receipt-key">Timeframe</span><span class="receipt-val">When they want it done</span></li>
-        <li><span class="receipt-key">Appointment</span><span class="receipt-val">Agreed with you, or passed to you the same day to arrange</span></li>
+      <ul class="terms">
+        <li>No retainer and no monthly fee.</li>
+        <li>No minimum term. Either of us can stop at any time.</li>
+        <li>If a buyer doesn't turn up, we rebook it at no charge.</li>
+        <li>We're not VAT-registered, so there's no VAT to add.</li>
       </ul>
     </div>
   </section>
 
-  <!-- 9. FINAL CTA -->
-  <section class="section" data-reveal>
-    <div class="container">
-      <div class="cta-band">
-        <h2>See which local businesses we'd contact for you.</h2>
-        <p>Book a free local buyer check: the owner-run sites near you we'd write to first, and who decides at each. The list is yours to keep, and the first qualified site visit we book you is on us.</p>
-        <div class="cta-band-actions" style="gap:var(--space-2);flex-wrap:wrap;">
-          <a href="/contact" class="btn btn-primary">Get Your Local Buyer Check</a>
-          <a href="/how-it-works" class="btn btn-ghost">See How It Works</a>
-        </div>
+  <section class="section result">
+    <div class="wrap">
+      <figure>
+        <blockquote>&ldquo;Definitely the best quote we have had.&rdquo;</blockquote>
+        <figcaption>The buyer at a logistics company, on the price from our client Cavalry Cleaning</figcaption>
+      </figure>
+      <div class="side">
+        <h2>How that came about</h2>
+        <p>We wrote to a logistics company in the Midlands for Cavalry Cleaning, an exterior cleaning firm in Northampton. They asked for a test clean and a price.</p>
+        <p>Lewis from Cavalry did the clean in November 2026 and sent his quote three days later. The buyer is still deciding on the contract.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap faq-grid">
+      <div>
+        <h2>Questions you might have</h2>
+        <p class="more"><a href="/faq">See all the questions</a></p>
+      </div>
+      <div class="faq">
+          <details>
+            <summary>Do you guarantee a number of appointments?</summary>
+            <div><p>No. We can't promise how many buyers will say yes. That's why you only pay for appointments that take place.</p></div>
+          </details>
+          <details>
+            <summary>How soon could I have one?</summary>
+            <div><p>It depends on your trade and your area. If we write from a new mailbox in your company's name, allow about a month before the first emails go out. New mailboxes have to be warmed up slowly or their emails land in spam.</p></div>
+          </details>
+          <details>
+            <summary>Do you ring people on my behalf?</summary>
+            <div><p>No. We write to buyers by email, and nobody is cold called in your name. Once a buyer has replied and wants to talk, you ring them, or we agree a time for you.</p></div>
+          </details>
+          <details>
+            <summary>What if I'm too busy to take on more work?</summary>
+            <div><p>Tell us and we'll slow down or pause. We set the pace around how many jobs you can take on.</p></div>
+          </details>
+          <details>
+            <summary>Can I give you a list of firms to leave out?</summary>
+            <div><p>Yes. Send us the customers you already have and we won't write to them. We keep the list encrypted and use it only for that.</p></div>
+          </details>
+        </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <div>
+        <h2>See which businesses near you we'd write to first.</h2>
+        <p>Get the list free by email, or book a short call with Sam.</p>
+      </div>
+      <a class="btn btn-navy" href="/contact">Get your free buyer check</a>
     </div>
   </section>
 
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <div class="footer-inner">
-      <div class="footer-col">
-        <h4>Sterling Outbound</h4>
-        <p style="max-width:260px;">We put site visits with commercial buyers in the diaries of cleaning and painting contractors.</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><img src="/img/logo-mark.png" width="38" height="38" alt="">Sterling Outbound</a>
+        <p>Appointments with local businesses, for commercial cleaning, painting and coatings firms across the UK.</p>
+        <p><a href="mailto:samuelfreeman@sterlingoutbound.com">samuelfreeman@sterlingoutbound.com</a></p>
       </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="mailto:samuelfreeman@sterlingoutbound.com">samuelfreeman@sterlingoutbound.com</a>
-        <a href="/contact">Local buyer check</a>
+      <div>
+        <h2>Who we help</h2>
+        <ul>
+          <li><a href="/sectors/cleaning">Commercial cleaning</a></li>
+          <li><a href="/sectors/painting">Painting and decorating</a></li>
+          <li><a href="/sectors/industrial-exterior">Industrial exterior and coatings</a></li>
+        </ul>
       </div>
-      <div class="footer-col">
-        <h4>Regions Served</h4>
-        <p>London &amp; the UK</p>
+      <div>
+        <h2>Sterling Outbound</h2>
+        <ul>
+          <li><a href="/how-it-works">How it works</a></li>
+          <li><a href="/about">About Sam Freeman</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/contact">Free buyer check</a></li>
+        </ul>
       </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <a href="/guides/pricing-a-cleaning-contract">Guide: pricing a cleaning contract</a>
-        <a href="/guides/cleaning-contract-renewals">Guide: cleaning contract renewals</a>
-        <a href="/privacy">Privacy Policy</a>
-        <a href="/terms">Terms</a>
+      <div>
+        <h2>Free guides</h2>
+        <ul>
+          <li><a href="/guides/pricing-a-cleaning-contract">Pricing a cleaning contract</a></li>
+          <li><a href="/guides/cleaning-contract-renewals">Cleaning contract renewals</a></li>
+        </ul>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Sterling Outbound, a trading name of Samuel Freeman (sole trader).</span>
-      <span>B2B outreach only, with a clear opt-out on every message.</span>
+    <div class="footer-legal">
+      <span>&copy; 2026 Sterling Outbound, a trading name of Samuel Freeman (sole trader). We only write to businesses, and every email has an opt-out.</span>
+      <span><a href="/privacy">Privacy</a><a href="/terms">Terms</a></span>
     </div>
   </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
-<script src="js/main.js"></script>
+<script src="/js/main.js"></script>
 </body>
 </html>
