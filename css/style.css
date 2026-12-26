@@ -127,8 +127,8 @@ a[href^="mailto:"] { overflow-wrap: anywhere; }
 
 /* Who you deal with */
 .person { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: clamp(32px, 6vw, 84px); align-items: center; }
-.person-photo { background: var(--tint); border-radius: 22px; overflow: hidden; }
-.person-photo img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; mix-blend-mode: multiply; }
+.person-photo { background: var(--navy); border-radius: 22px; overflow: hidden; }
+.person-photo img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
 .person p { margin-top: 16px; font-size: 1.125rem; }
 .person .links { display: flex; flex-wrap: wrap; gap: 8px 26px; font-weight: 600; }
 
